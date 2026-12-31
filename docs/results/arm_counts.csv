@@ -1,6 +1,0 @@
-﻿arm,trials,valid,accepted,accepted_code,accepted_predictions,distinct_predictions,same_as_parent,repairs,recovered_trials,invalid,mae_alerts
-full,90,75,1,1,1,40,16,22,7,15,1
-score_only,90,77,2,2,1,42,12,21,8,13,0
-no_meta,90,40,1,1,1,32,2,55,5,50,0
-random,90,90,1,1,1,90,0,0,0,0,0
-guided,90,62,2,1,1,32,1,33,5,28,0
