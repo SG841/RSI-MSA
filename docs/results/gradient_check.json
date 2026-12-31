@@ -1,0 +1,149 @@
+{
+  "run": "full",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "logits_per_seed": 229,
+  "probe_epoch": 1,
+  "parent_losses": [
+    0.8886582851409912,
+    0.8588472604751587,
+    0.9273959994316101
+  ],
+  "trials": [
+    {
+      "id": 6,
+      "recipe": "bcc21ab04b4e1ebccaa915220fe16fe88efc3d32762c7a40245db377f3be4730",
+      "same_validation_predictions": false,
+      "loss_delta": [
+        -0.2663809657096863,
+        -0.27901917695999146,
+        -0.27192360162734985
+      ],
+      "changed_gradient_values": 687,
+      "max_abs_gradient_delta": 0.008471909910440445
+    },
+    {
+      "id": 15,
+      "recipe": "dfebc3dfbd14c200db29ce6c8e05f856f5d3404c7668ce46bda99f12e378f202",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        1.572052240371704,
+        1.4410480260849,
+        1.5720522999763489
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 16,
+      "recipe": "d463dd0817f4d5b52e3518c9be92c23d03c1d3d2161cbe9134a06d085ef36852",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.05256497859954834,
+        0.052172183990478516,
+        0.05246007442474365
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 19,
+      "recipe": "15fecdd547381d4659c2435e868c6665ee40501b701dd44f9bfcc8303c5f612d",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.02562129497528076,
+        0.02507120370864868,
+        0.025787174701690674
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 20,
+      "recipe": "40844db37d3f7cf2d5d9436add4bbf764571a0c8c22ea8762dd80ac66d5a2342",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.7860262393951416,
+        0.7205239534378052,
+        0.7860261797904968
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 21,
+      "recipe": "debfd7f0b1a74f8f2832446c67ecca6df8a3038101f310e4cf9f91c7a012a83b",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        1.572052240371704,
+        1.4410480260849,
+        1.5720522999763489
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 22,
+      "recipe": "fb0bf5ef1b98a85f4dea2ecde9ab673d758b80c27ddbc239dd185394b08efb97",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.02527010440826416,
+        0.02439671754837036,
+        0.025270044803619385
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 23,
+      "recipe": "c1984f25339e5f998d89dfe7de98fa3019213ae6047345e06c4c94976f470d8d",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        1.572052240371704,
+        1.4410480260849,
+        1.5720522999763489
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 24,
+      "recipe": "46283665cf4842116f955da7980bbd3857c077444bbbce51eb69dc6853d53690",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.055335819721221924,
+        0.05470991134643555,
+        0.055236876010894775
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 25,
+      "recipe": "e516771a18f50eae01a4299a12a7e417cee06d6aa439ab6e475fb7e0584c385e",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.7860262393951416,
+        0.7205239534378052,
+        0.7860261797904968
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    },
+    {
+      "id": 30,
+      "recipe": "cb132ab857d8bf302a62c67c3858f56e4aea5f4c09ec98c4e24cea6f667b80e7",
+      "same_validation_predictions": true,
+      "loss_delta": [
+        0.7860262393951416,
+        0.7205239534378052,
+        0.7860261797904968
+      ],
+      "changed_gradient_values": 0,
+      "max_abs_gradient_delta": 0.0
+    }
+  ]
+}

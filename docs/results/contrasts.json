@@ -1,0 +1,811 @@
+{
+  "policy": {
+    "valid_exact_replays": 8,
+    "wins_exact_replays": 3,
+    "mean_gain_exact_replays": -0.4287015820874114,
+    "median_gain_exact_replays": -0.15765249837829742,
+    "trials": 15,
+    "valid_pairs": 10,
+    "same_first_response": 15,
+    "strategy_text_changed": 15,
+    "response_changed": 15,
+    "repair_seed_changed": 2,
+    "raw_code_reproduced": 13,
+    "ast_reproduced": 13,
+    "ast_different": 15,
+    "parseable_asts": 15,
+    "mean_gain": -2.644065726267866,
+    "median_gain": -0.3759667462484444,
+    "wins": 3,
+    "losses": 7,
+    "ties": 0,
+    "current_accepted": 0,
+    "current_invalid": 0,
+    "current_calls": 17,
+    "current_epochs": 638,
+    "current_tokens": 86231,
+    "initial_accepted": 1,
+    "initial_invalid": 5,
+    "initial_calls": 20,
+    "initial_epochs": 430,
+    "initial_tokens": 99073
+  },
+  "edges": [
+    {
+      "run": "full",
+      "source_summary": "60a0e8394cf4275d5d30cedc2f790d2b39927280e5aa9115a9e91b37812586a8",
+      "parent": 0,
+      "child": 28,
+      "original_status": "rejected",
+      "original_delta": 0.1760981188180466,
+      "original_threshold": 0.6559069877558629,
+      "n_accepted": 2,
+      "mean_delta": -0.1913495106413574,
+      "sd_delta": 1.086768314543542,
+      "deltas": [
+        -0.9634266077564888,
+        -0.5615066458670555,
+        -0.8676535725752501,
+        0.032625084786545244,
+        -0.3692459730573887,
+        0.43267362889211824,
+        0.002697370652597897,
+        1.370866528429545,
+        -1.8126307754038748,
+        -0.9647782047030375,
+        -1.3502356776397875,
+        -0.4446982841719631,
+        -1.3277190404566426,
+        0.0341099191715557,
+        -0.04204180305953287,
+        0.45707029611303085,
+        -0.4199858306247535,
+        2.298229834906337,
+        0.02792724951444825,
+        -0.8726674609183931,
+        -2.355548866898147,
+        0.3762639411840212,
+        1.3386910260032323,
+        1.3885956080863053
+      ],
+      "blocks": [
+        {
+          "score": 83.00965979197179,
+          "score_std": 0.23216505929880657,
+          "delta": -0.7975289420662648,
+          "se": 0.2585988681853713,
+          "threshold": 0.3,
+          "status": "rejected",
+          "seeds": [
+            200,
+            201,
+            202
+          ],
+          "parent": 83.80718873403805,
+          "parent_sd": 0.3830398270689965,
+          "eval_seconds": 34.67722240416333,
+          "epochs": 116
+        },
+        {
+          "score": 82.58412904997141,
+          "score_std": 0.2306789495279552,
+          "delta": 0.03201758020708212,
+          "se": 0.2757566597668699,
+          "threshold": 0.3,
+          "status": "rejected",
+          "seeds": [
+            203,
+            204,
+            205
+          ],
+          "parent": 82.55211146976433,
+          "parent_sd": 0.4182253321620091,
+          "eval_seconds": 24.397186804562807,
+          "epochs": 82
+        },
+        {
+          "score": 82.42461810437992,
+          "score_std": 0.3942735823013947,
+          "delta": -0.14635562544057734,
+          "se": 0.6959683558621095,
+          "threshold": 0.6959683558621095,
+          "status": "rejected",
+          "seeds": [
+            206,
+            207,
+            208
+          ],
+          "parent": 82.5709737298205,
+          "parent_sd": 1.1391506482390505,
+          "eval_seconds": 25.08549767686054,
+          "epochs": 86
+        },
+        {
+          "score": 82.41656289276376,
+          "score_std": 0.3610917304109593,
+          "delta": -0.9199040555049294,
+          "se": 0.20857351058443338,
+          "threshold": 0.3,
+          "status": "rejected",
+          "seeds": [
+            209,
+            210,
+            211
+          ],
+          "parent": 83.3364669482687,
+          "parent_sd": 0.011022258451121283,
+          "eval_seconds": 25.14990974823013,
+          "epochs": 79
+        },
+        {
+          "score": 83.19412049724046,
+          "score_std": 0.8793304383155718,
+          "delta": -0.44521697478154465,
+          "se": 0.9022215812362048,
+          "threshold": 0.9022215812362048,
+          "status": "rejected",
+          "seeds": [
+            212,
+            213,
+            214
+          ],
+          "parent": 83.639337472022,
+          "parent_sd": 1.2918162892597453,
+          "eval_seconds": 22.971656901296228,
+          "epochs": 82
+        },
+        {
+          "score": 84.39050434034533,
+          "score_std": 1.1629368168885195,
+          "delta": 0.7784381001315381,
+          "se": 0.7200280594974452,
+          "threshold": 0.7200280594974452,
+          "status": "accepted",
+          "seeds": [
+            215,
+            216,
+            217
+          ],
+          "parent": 83.61206624021379,
+          "parent_sd": 0.4504433142096432,
+          "eval_seconds": 37.85176528710872,
+          "epochs": 124
+        },
+        {
+          "score": 83.47588978343045,
+          "score_std": 0.5889292441264111,
+          "delta": -1.066763026100702,
+          "se": 0.4267105954527608,
+          "threshold": 0.4267105954527608,
+          "status": "rejected",
+          "seeds": [
+            218,
+            219,
+            220
+          ],
+          "parent": 84.54265280953115,
+          "parent_sd": 0.44655138811523487,
+          "eval_seconds": 32.00799687486142,
+          "epochs": 101
+        },
+        {
+          "score": 84.0945043133276,
+          "score_std": 0.18603059032679026,
+          "delta": 1.0345168584245101,
+          "se": 0.34872857699364496,
+          "threshold": 0.34872857699364496,
+          "status": "accepted",
+          "seeds": [
+            221,
+            222,
+            223
+          ],
+          "parent": 83.0599874549031,
+          "parent_sd": 0.5746542270780783,
+          "eval_seconds": 28.05785261001438,
+          "epochs": 94
+        }
+      ],
+      "artifacts": {
+        "block_00/node_0000.json": "f3e36a883780908b90e7264ed1a3e3552279af33816630688516b4fe419a7df9",
+        "block_00/node_0028.json": "417185d913457cd3ef1a5e5726166a53e4d5a0a5c01887b23f969f53548ebf81",
+        "block_01/node_0000.json": "942b079ee6c945e5025d0953703cdf7cf135b2a79a20dda80647857b947e08f1",
+        "block_01/node_0028.json": "04d0a5f677f10fcdbf0750c39c12ba846e72d262347237903b78de7e5716e1f4",
+        "block_02/node_0000.json": "4108b2c5d0d63ae285b6cd3730139285910380ca351f5cac8cc5c106c31393b5",
+        "block_02/node_0028.json": "a273b5968878b0decc85075d40ce2d0c7a72d587cfe9958270acb15ed3a63ac7",
+        "block_03/node_0000.json": "a562f0ba1273cf94e92254d1d9aa22c906d4e708a839ea085ee31e3b32359b95",
+        "block_03/node_0028.json": "fe6a3a699db63bfd60159f659db2f161be8e1c41103337f47e063e1552cc42e5",
+        "block_04/node_0000.json": "0393ac84d58cdd0a77f441f2fc3d63c04011dce441f8c95077b82bf518da00d1",
+        "block_04/node_0028.json": "3287f05228bf2c65990cdb119faaaa8772ef1c46bbff4eaafaffd5b504362647",
+        "block_05/node_0000.json": "30508b5247f66c6034c0bfcd55efc5583874c4f46915d80dfb8b2b7973835cb5",
+        "block_05/node_0028.json": "2227c4dc9afed894baaee485b7a2463d01a8ac6e9531854400c79ad37abeed27",
+        "block_06/node_0000.json": "892a2e0c2e180a39bce8cc94e1237a84eb3ce90839bb5b1a6f3ba3f0ff1c681e",
+        "block_06/node_0028.json": "431e21835a089c036c3b06ed21efeeedce750812323328d8c71f7e46c838f92a",
+        "block_07/node_0000.json": "025fd8be48ef249e3628d592cb2d7981c2211b0da0fddf3b182302e15c6c9880",
+        "block_07/node_0028.json": "d96ba57be2821aa165f6308c2c7f31c10eedad69e140887eb642e9c29f06b9ff"
+      }
+    },
+    {
+      "run": "score_only",
+      "source_summary": "bdcfc6dff8efafd6ca86cfe70e7d098daa445757bd656fff039d78cb7f353918",
+      "parent": 0,
+      "child": 10,
+      "original_status": "rejected",
+      "original_delta": 0.1499302963864153,
+      "original_threshold": 0.4966586318634326,
+      "n_accepted": 2,
+      "mean_delta": -0.12642503632010182,
+      "sd_delta": 1.0756458315932265,
+      "deltas": [
+        -0.46410569102820887,
+        -0.01734563361432606,
+        -0.8765653136860436,
+        -0.45723881574573966,
+        0.9832267761549929,
+        0.9025799949503011,
+        0.9194737050245294,
+        2.765251804393756,
+        0.4710741910496381,
+        0.4575318214081534,
+        -1.3501672417402801,
+        -0.4446982841719631,
+        -0.9282606060010465,
+        0.012857548889513737,
+        -0.021629670886525787,
+        0.011762311762311128,
+        -1.2937807744419274,
+        0.47834790481847733,
+        -2.7259465180230933,
+        -0.8556155778377956,
+        -1.3470169728745418,
+        -0.06389803579368447,
+        0.43545494046975364,
+        0.37450726524130573
+      ],
+      "blocks": [
+        {
+          "score": 83.35451652126186,
+          "score_std": 0.38627904301179117,
+          "delta": -0.45267221277619285,
+          "se": 0.31407589751053905,
+          "threshold": 0.31407589751053905,
+          "status": "rejected",
+          "seeds": [
+            200,
+            201,
+            202
+          ],
+          "parent": 83.80718873403805,
+          "parent_sd": 0.3830398270689965,
+          "eval_seconds": 33.958884879015386,
+          "epochs": 109
+        },
+        {
+          "score": 83.0283007882175,
+          "score_std": 0.576352757367262,
+          "delta": 0.47618931845318,
+          "se": 0.41113458031276845,
+          "threshold": 0.41113458031276845,
+          "status": "accepted",
+          "seeds": [
+            203,
+            204,
+            205
+          ],
+          "parent": 82.55211146976433,
+          "parent_sd": 0.4182253321620091,
+          "eval_seconds": 32.28630399191752,
+          "epochs": 98
+        },
+        {
+          "score": 83.95624029664314,
+          "score_std": 0.1970027852308998,
+          "delta": 1.3852665668226507,
+          "se": 0.667451445617877,
+          "threshold": 0.667451445617877,
+          "status": "accepted",
+          "seeds": [
+            206,
+            207,
+            208
+          ],
+          "parent": 82.5709737298205,
+          "parent_sd": 1.1391506482390505,
+          "eval_seconds": 20.470175820868462,
+          "epochs": 83
+        },
+        {
+          "score": 82.89068904676732,
+          "score_std": 0.7380613532971783,
+          "delta": -0.44577790150137275,
+          "se": 0.4261674363487609,
+          "threshold": 0.4261674363487609,
+          "status": "rejected",
+          "seeds": [
+            209,
+            210,
+            211
+          ],
+          "parent": 83.3364669482687,
+          "parent_sd": 0.011022258451121283,
+          "eval_seconds": 27.376476015895605,
+          "epochs": 90
+        },
+        {
+          "score": 83.32699322935598,
+          "score_std": 0.9747194772688116,
+          "delta": -0.312344242666029,
+          "se": 0.934321034149755,
+          "threshold": 0.934321034149755,
+          "status": "rejected",
+          "seeds": [
+            212,
+            213,
+            214
+          ],
+          "parent": 83.639337472022,
+          "parent_sd": 1.2918162892597453,
+          "eval_seconds": 24.130157119128853,
+          "epochs": 78
+        },
+        {
+          "score": 83.34417605426007,
+          "score_std": 0.9945667435510369,
+          "delta": -0.2678901859537177,
+          "se": 0.6303602638422681,
+          "threshold": 0.6303602638422681,
+          "status": "rejected",
+          "seeds": [
+            215,
+            216,
+            217
+          ],
+          "parent": 83.61206624021379,
+          "parent_sd": 0.4504433142096432,
+          "eval_seconds": 35.64396076928824,
+          "epochs": 121
+        },
+        {
+          "score": 82.89979311995266,
+          "score_std": 1.0110258499949099,
+          "delta": -1.6428596895784864,
+          "se": 0.6381173903458969,
+          "threshold": 0.6381173903458969,
+          "status": "rejected",
+          "seeds": [
+            218,
+            219,
+            220
+          ],
+          "parent": 84.54265280953115,
+          "parent_sd": 0.44655138811523487,
+          "eval_seconds": 31.283292047213763,
+          "epochs": 104
+        },
+        {
+          "score": 83.3086755115422,
+          "score_std": 0.38646519412235036,
+          "delta": 0.24868805663911075,
+          "se": 0.39982614011873113,
+          "threshold": 0.39982614011873113,
+          "status": "rejected",
+          "seeds": [
+            221,
+            222,
+            223
+          ],
+          "parent": 83.0599874549031,
+          "parent_sd": 0.5746542270780783,
+          "eval_seconds": 31.309955968987197,
+          "epochs": 104
+        }
+      ],
+      "artifacts": {
+        "block_00/node_0000.json": "cdae011804c5cb0f070ce893a1aae33e92866513182a148722722c948715a95a",
+        "block_00/node_0010.json": "82cbec3572521fe2cc7b2ba7b366a99e3dc780bdb0dd4fc7e9ae62cd1ed95ee7",
+        "block_01/node_0000.json": "5cfb773c54d336b8f6dfa0d2d30e21c10a5bea489f2c8fb05a675377db7ea736",
+        "block_01/node_0010.json": "338ae72c0a7c6f1004aaef35ce3a404d9af02e6ff4bfe1e36a6bfff38c806f2b",
+        "block_02/node_0000.json": "3d62bd40c5e48975cf02738bb10dfc7977a6ef7b4738188fbb7d263542d9d131",
+        "block_02/node_0010.json": "5f00a2ca0de20b2d3078153d94831b0b2f618351fc6ab8152fc7d64f8b860a91",
+        "block_03/node_0000.json": "29a1dcfce68c67967c1d61f9532be1753099c1758c2afceea41afac3f26a03e6",
+        "block_03/node_0010.json": "a93b616478baf190580a0e7095647bba542c54b344dd5c3bb13d95a0553090e7",
+        "block_04/node_0000.json": "2f1b231ffb7a5bcde6534f54d0f9b17143b761c11acd58b02a9b9ce4c55e5d54",
+        "block_04/node_0010.json": "ff2b4a31245a68f292a7b3b3ad335c827a450c72bf8696de1daa6acdc8fc5e3f",
+        "block_05/node_0000.json": "b0e24399ccbd05ca52bc391d05c9477dffe06b04878417585410e159d9c8a4e5",
+        "block_05/node_0010.json": "67732212c79c514154e0b08f2543c21bd839926399aedb3bdfe682d7af08504a",
+        "block_06/node_0000.json": "2a141b27e5fac90851ab59a2d5047073f6e838b8cd41bbf49204b1532a967c53",
+        "block_06/node_0010.json": "b4af44274eaed58d0526f63b2a43ff9caca0a04af272e4d78aa68cc9b6723b98",
+        "block_07/node_0000.json": "be333ae20035d111dc2d0685049aefae4176bd9fd0e882346e1fa4ffe1348680",
+        "block_07/node_0010.json": "0bc9a8cb9aa73065884b08e1defeea3eead492f2e35c19f5f0908ff79995db85"
+      }
+    },
+    {
+      "run": "no_meta",
+      "source_summary": "c796c417267b05ff906e341f95b5c58f2fab9ed26d6aedc472be04784b62e599",
+      "parent": 0,
+      "child": 27,
+      "original_status": "rejected",
+      "original_delta": 0.0,
+      "original_threshold": 0.5217789400733789,
+      "n_accepted": 0,
+      "mean_delta": 0.0,
+      "sd_delta": 0.0,
+      "deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocks": [
+        {
+          "score": 83.80718873403805,
+          "score_std": 0.3830398270689965,
+          "delta": 0.0,
+          "se": 0.3127507091609831,
+          "threshold": 0.3127507091609831,
+          "status": "rejected",
+          "seeds": [
+            200,
+            201,
+            202
+          ],
+          "parent": 83.80718873403805,
+          "parent_sd": 0.3830398270689965,
+          "eval_seconds": 36.325309842359275,
+          "epochs": 130
+        },
+        {
+          "score": 82.55211146976433,
+          "score_std": 0.4182253321620091,
+          "delta": 0.0,
+          "se": 0.34147955376764294,
+          "threshold": 0.34147955376764294,
+          "status": "rejected",
+          "seeds": [
+            203,
+            204,
+            205
+          ],
+          "parent": 82.55211146976433,
+          "parent_sd": 0.4182253321620091,
+          "eval_seconds": 28.590277729555964,
+          "epochs": 90
+        },
+        {
+          "score": 82.5709737298205,
+          "score_std": 1.1391506482390505,
+          "delta": 0.0,
+          "se": 0.9301126094487875,
+          "threshold": 0.9301126094487875,
+          "status": "rejected",
+          "seeds": [
+            206,
+            207,
+            208
+          ],
+          "parent": 82.5709737298205,
+          "parent_sd": 1.1391506482390505,
+          "eval_seconds": 21.699477644637227,
+          "epochs": 78
+        },
+        {
+          "score": 83.3364669482687,
+          "score_std": 0.011022258451121283,
+          "delta": 0.0,
+          "se": 0.00899963633944226,
+          "threshold": 0.3,
+          "status": "rejected",
+          "seeds": [
+            209,
+            210,
+            211
+          ],
+          "parent": 83.3364669482687,
+          "parent_sd": 0.011022258451121283,
+          "eval_seconds": 27.71828879415989,
+          "epochs": 88
+        },
+        {
+          "score": 83.639337472022,
+          "score_std": 1.2918162892597453,
+          "delta": 0.0,
+          "se": 1.0547635833673243,
+          "threshold": 1.0547635833673243,
+          "status": "rejected",
+          "seeds": [
+            212,
+            213,
+            214
+          ],
+          "parent": 83.639337472022,
+          "parent_sd": 1.2918162892597453,
+          "eval_seconds": 23.58530822582543,
+          "epochs": 74
+        },
+        {
+          "score": 83.61206624021379,
+          "score_std": 0.4504433142096432,
+          "delta": 0.0,
+          "se": 0.36778542595392705,
+          "threshold": 0.36778542595392705,
+          "status": "rejected",
+          "seeds": [
+            215,
+            216,
+            217
+          ],
+          "parent": 83.61206624021379,
+          "parent_sd": 0.4504433142096432,
+          "eval_seconds": 40.69409234588966,
+          "epochs": 136
+        },
+        {
+          "score": 84.54265280953115,
+          "score_std": 0.44655138811523487,
+          "delta": 0.0,
+          "se": 0.36460768160461926,
+          "threshold": 0.36460768160461926,
+          "status": "rejected",
+          "seeds": [
+            218,
+            219,
+            220
+          ],
+          "parent": 84.54265280953115,
+          "parent_sd": 0.44655138811523487,
+          "eval_seconds": 37.283001942094415,
+          "epochs": 120
+        },
+        {
+          "score": 83.0599874549031,
+          "score_std": 0.5746542270780783,
+          "delta": 0.0,
+          "se": 0.469203211624916,
+          "threshold": 0.469203211624916,
+          "status": "rejected",
+          "seeds": [
+            221,
+            222,
+            223
+          ],
+          "parent": 83.0599874549031,
+          "parent_sd": 0.5746542270780783,
+          "eval_seconds": 28.83546924078837,
+          "epochs": 90
+        }
+      ],
+      "artifacts": {
+        "block_00/node_0000.json": "90ac62d40a749713ead5cf690d6c58b1d813e9673843c45fd482f813df85c340",
+        "block_00/node_0027.json": "f979c36fb0e2c198fd39916a2b7b4bd53ab06698ca6927f06d294d7ee8e4e9ef",
+        "block_01/node_0000.json": "bdeb3799bf5368b18913b7fab32bea915d3a56a5cbe293ea4ded8201b455ed75",
+        "block_01/node_0027.json": "17002d98a9a09a195b3597d472aeda86aee765c28dc7a6d5bf92b58f7e67e25e",
+        "block_02/node_0000.json": "9b97dab038edda4e4c9b00be5106f0ab1f222dc66d2c30b45b5c5f44297f9500",
+        "block_02/node_0027.json": "71f762f92add2341971e13b18609da9a41330385dcfed886630393eacce32b5a",
+        "block_03/node_0000.json": "a1be767fe567af22012b03464f3ba7173d3b7b80b7b82f61a8800dcafafe8f5f",
+        "block_03/node_0027.json": "8d11d97affc5666790e6ffcd9c8259973977bc4d438dcbacedf7c55bfffa4edc",
+        "block_04/node_0000.json": "405a16186511677cd6555fd5f58837a8657f049cf2d1bb2c2339aac33e0caa22",
+        "block_04/node_0027.json": "0ab1158f55d7bb544f395b3d790de95c05e305c95d6810fe5ac1f245cd18ea1f",
+        "block_05/node_0000.json": "e29d5f4113f3a4303fe6609a44b946fe66eb10c93dd3bbf25a472819006d36c3",
+        "block_05/node_0027.json": "8a2851e12f38fd4acfaefdb4880d3ff3ecdd1cd541ffca6ca226c4aea3e8b3a8",
+        "block_06/node_0000.json": "c7fa2f4898ec68aee5f66eb444f1f12c8057a76e520dfe8f9ab814018b9d4e0b",
+        "block_06/node_0027.json": "817a2533154fa25bc02f6fbc19b2dffb1e99b4727d5673b8a316bfe200959280",
+        "block_07/node_0000.json": "bedce187308e4199be88471e8d4220e537d15f919cad676bca359ffc014c901e",
+        "block_07/node_0027.json": "6685517d25fadded64ec592d75d3f2c77a07f965fb7b09c99a76ec14d11d0045"
+      }
+    },
+    {
+      "run": "random",
+      "source_summary": "d4f823c26983c7c94a5bcef387208a60bbd8dfe3258651d3c7125b217adb9616",
+      "parent": 0,
+      "child": 29,
+      "original_status": "rejected",
+      "original_delta": 0.318511038300457,
+      "original_threshold": 0.38623428526682546,
+      "n_accepted": 3,
+      "mean_delta": 0.04824441530636806,
+      "sd_delta": 1.4522072200493623,
+      "deltas": [
+        -0.4949672577182156,
+        -0.4974388352583077,
+        -1.3343155271796832,
+        0.3791876031039436,
+        2.3140098503591275,
+        2.7144305762024032,
+        0.4404992596367805,
+        2.3077199829856028,
+        -0.48905203817380993,
+        -0.9499995677021644,
+        0.9032360855334787,
+        1.3386693937277414,
+        -2.718946065716679,
+        -0.014371553533720771,
+        0.45670914105703275,
+        -0.9141636141635985,
+        1.0142112631543796,
+        1.828336272780703,
+        -1.3035030481162977,
+        -1.3476395047356817,
+        -1.8672364672364665,
+        -1.48216408911901,
+        -0.5013985140863042,
+        1.3760526215515796
+      ],
+      "blocks": [
+        {
+          "score": 83.03161486065265,
+          "score_std": 0.5728573547487207,
+          "delta": -0.7755738733853974,
+          "se": 0.39786306606283034,
+          "threshold": 0.39786306606283034,
+          "status": "rejected",
+          "seeds": [
+            200,
+            201,
+            202
+          ],
+          "parent": 83.80718873403805,
+          "parent_sd": 0.3830398270689965,
+          "eval_seconds": 40.020599665120244,
+          "epochs": 110
+        },
+        {
+          "score": 84.35465414631948,
+          "score_std": 0.7993468124058891,
+          "delta": 1.8025426765551487,
+          "se": 0.5208543478316751,
+          "threshold": 0.5208543478316751,
+          "status": "accepted",
+          "seeds": [
+            203,
+            204,
+            205
+          ],
+          "parent": 82.55211146976433,
+          "parent_sd": 0.4182253321620091,
+          "eval_seconds": 35.06486579729244,
+          "epochs": 91
+        },
+        {
+          "score": 83.3240294646367,
+          "score_std": 0.03548069815435372,
+          "delta": 0.7530557348162006,
+          "se": 0.6580078721223552,
+          "threshold": 0.6580078721223552,
+          "status": "accepted",
+          "seeds": [
+            206,
+            207,
+            208
+          ],
+          "parent": 82.5709737298205,
+          "parent_sd": 1.1391506482390505,
+          "eval_seconds": 40.612279624678195,
+          "epochs": 101
+        },
+        {
+          "score": 83.76710225212169,
+          "score_std": 0.9852126150138832,
+          "delta": 0.43063530385299487,
+          "se": 0.5688483649631823,
+          "threshold": 0.5688483649631823,
+          "status": "rejected",
+          "seeds": [
+            209,
+            210,
+            211
+          ],
+          "parent": 83.3364669482687,
+          "parent_sd": 0.011022258451121283,
+          "eval_seconds": 39.070714003406465,
+          "epochs": 100
+        },
+        {
+          "score": 82.88046797929088,
+          "score_std": 0.6242413844733613,
+          "delta": -0.7588694927311224,
+          "se": 0.8283450632206437,
+          "threshold": 0.8283450632206437,
+          "status": "rejected",
+          "seeds": [
+            212,
+            213,
+            214
+          ],
+          "parent": 83.639337472022,
+          "parent_sd": 1.2918162892597453,
+          "eval_seconds": 30.850084313657135,
+          "epochs": 78
+        },
+        {
+          "score": 84.2548608808043,
+          "score_std": 0.7464877156326901,
+          "delta": 0.642794640590509,
+          "se": 0.5033696749264499,
+          "threshold": 0.5033696749264499,
+          "status": "accepted",
+          "seeds": [
+            215,
+            216,
+            217
+          ],
+          "parent": 83.61206624021379,
+          "parent_sd": 0.4504433142096432,
+          "eval_seconds": 48.39079853799194,
+          "epochs": 130
+        },
+        {
+          "score": 83.03652646950167,
+          "score_std": 0.19154486080467933,
+          "delta": -1.506126340029482,
+          "se": 0.2805337626313614,
+          "threshold": 0.3,
+          "status": "rejected",
+          "seeds": [
+            218,
+            219,
+            220
+          ],
+          "parent": 84.54265280953115,
+          "parent_sd": 0.44655138811523487,
+          "eval_seconds": 40.53078137990087,
+          "epochs": 108
+        },
+        {
+          "score": 82.85748412768517,
+          "score_std": 0.6811578342033061,
+          "delta": -0.20250332721792574,
+          "se": 0.5145235581892703,
+          "threshold": 0.5145235581892703,
+          "status": "rejected",
+          "seeds": [
+            221,
+            222,
+            223
+          ],
+          "parent": 83.0599874549031,
+          "parent_sd": 0.5746542270780783,
+          "eval_seconds": 30.158276825211942,
+          "epochs": 85
+        }
+      ],
+      "artifacts": {
+        "block_00/node_0000.json": "8f6a387f850c8a63a83438d2bd15cdd5fc23713799ac9765392213613887ab21",
+        "block_00/node_0029.json": "5b1138295a6b4c8b36efe8f7efbde809504d6008dda1ed60ba9a6efc5f9f1cff",
+        "block_01/node_0000.json": "a15646ff970f0655272a8c8652bb68b158c0eb0f41b26547750775c4bc531476",
+        "block_01/node_0029.json": "46c50ee0c79c6d89f30840bac370843d2de61b755765cf88a1033cb85681670b",
+        "block_02/node_0000.json": "645464a2367fac9e007372f1b361d1f3eb6f70222b416521db6b71face2c1236",
+        "block_02/node_0029.json": "1b3328c5c0ff3dffeef70cbbd993abb40ff595b20bef304a6645169bfd37548a",
+        "block_03/node_0000.json": "9f8b2162bdfb1a63d2a2ecb2b98fc1040b663cc19a67d88302a3d78cafc1e40a",
+        "block_03/node_0029.json": "5d5dfe2cf6632ac5baf8aab9a354ed1f26697f262278e5d66f59d4c57b0613fb",
+        "block_04/node_0000.json": "ad7dd8ad6cb67d0c0468ed6012f8319b64688a0609431338346d47e74fff2315",
+        "block_04/node_0029.json": "4b09841933b89db56cefa156ac58131e6240ac20e12323bfd1fdec5a328c77d1",
+        "block_05/node_0000.json": "e2841a9cc2cf0b35729a2fc5b518d66088331addbe5c72624b1967a8806e3397",
+        "block_05/node_0029.json": "7cb2333921c72aa5516f9e30bc6f42d5353ee6fdcd86bc3d0f05aec9b6546852",
+        "block_06/node_0000.json": "09bcfb6a606b4abcd83d0846c67cf14e3e9bc6d4e66d4e31a2469f737c1d0d86",
+        "block_06/node_0029.json": "c394e6f933a5648442cd9d3c80d1d754c23ccdfc05f257a2b74b6309cd569c7e",
+        "block_07/node_0000.json": "ac91713eef04913b5331c5f0d9e285d4eb7aed185820056cdb24c888074cf4bc",
+        "block_07/node_0029.json": "ab4f3ae7ea06f547cc4b8f914b2034a0940683b8ee42860e7522b44bdadc3964"
+      }
+    }
+  ]
+}

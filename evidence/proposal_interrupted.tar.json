@@ -1,0 +1,235 @@
+{
+  "reason": "E23 z.new_tensor under fresh worker; replace equivalent scalar construction; restart all arms without selecting any endpoint",
+  "source": "bbfb347ba842112ea2c813cd67d821765f76571c",
+  "sha256": "b97e1f82e538f1d48824faad798a2d04ab20ea9adeee7ee82936cc8478206c65",
+  "committed_before_restart": 69,
+  "responses_before_restart": 68,
+  "runs": {
+    "edit_s0": {
+      "trials": 3,
+      "status": {
+        "accepted": 2,
+        "rejected": 1
+      },
+      "archive": "ff16dc6b63c04d62b74e5669980364f0849f3154faa1767d62be20a7a0712046"
+    },
+    "edit_s1": {
+      "trials": 3,
+      "status": {
+        "accepted": 1,
+        "rejected": 2
+      },
+      "archive": "f79e48324718d5430a2ea19c7e8befd5909a453c8eddb2c85597d4de94f15eab"
+    },
+    "edit_s2": {
+      "trials": 2,
+      "status": {
+        "accepted": 2
+      },
+      "archive": "31ecdebe9cfd008b1fc48be04faacc2fb5ca9f03e98f877fbadcdded6efecb7f"
+    },
+    "edit_s3": {
+      "trials": 2,
+      "status": {
+        "accepted": 1,
+        "rejected": 1
+      },
+      "archive": "a4d208d900f7c896219c1082090cc7a205f23928107789300157188427fc2621"
+    },
+    "edit_s4": {
+      "trials": 2,
+      "status": {
+        "accepted": 1,
+        "rejected": 1
+      },
+      "archive": "b4dcd56edc46457e52a6945c1f61550ee4a078719f6f1cab51f8b1d4db90ef10"
+    },
+    "edit_s5": {
+      "trials": 2,
+      "status": {
+        "accepted": 1,
+        "rejected": 1
+      },
+      "archive": "2a1c6579d9a569a983ef8779d34bb8bfd252c9a16b70c4fe4ead50547cba8c88"
+    },
+    "gate_s0": {
+      "trials": 2,
+      "status": {
+        "invalid": 2
+      },
+      "archive": "046799b883e4b3f8b85bc89802efa4166959cd10137ed5e260499e38e29a8006"
+    },
+    "gate_s1": {
+      "trials": 2,
+      "status": {
+        "invalid": 1,
+        "rejected": 1
+      },
+      "archive": "78be7f30b1aa004842798caa778e7faf13bae5e7a2a25d842fefd94bb56ac8d1"
+    },
+    "gate_s2": {
+      "trials": 1,
+      "status": {
+        "rejected": 1
+      },
+      "archive": "294e7f386fe255442bff0fa368294832fff03029aa7fac4475fc0319f52e4259"
+    },
+    "gate_s3": {
+      "trials": 1,
+      "status": {
+        "rejected": 1
+      },
+      "archive": "eaf0d96f9d84bda09afd854b0d53a71069d795a10c78a442bdf38438dfe739b0"
+    },
+    "gate_s4": {
+      "trials": 1,
+      "status": {
+        "invalid": 1
+      },
+      "archive": "2bd37d4cd1cd5842f5766604d99d2acb2f2638d26b3dbe764c9308d5b45bfbab"
+    },
+    "gate_s5": {
+      "trials": 1,
+      "status": {
+        "rejected": 1
+      },
+      "archive": "adee3c6fcf08dcd9db44d8e679f4c19faa4d6cff80af46ea22d1ce2f59120b12"
+    },
+    "uniform_s0": {
+      "trials": 4,
+      "status": {
+        "rejected": 3,
+        "accepted": 1
+      },
+      "archive": "5b6b4a994b6bab1d7eed39787a05b901098179575258a766cc5fc52ceb296f28"
+    },
+    "uniform_s1": {
+      "trials": 5,
+      "status": {
+        "rejected": 4,
+        "invalid": 1
+      },
+      "archive": "7d841d507c24f911810c290c34a2fdddd549c340e57840e1a6da2db0da175ef1"
+    },
+    "uniform_s2": {
+      "trials": 4,
+      "status": {
+        "rejected": 2,
+        "accepted": 2
+      },
+      "archive": "91b93ae468891c0e4f9f1f51d6af1e83012a31b9b26d9dc9211af31355998762"
+    },
+    "uniform_s3": {
+      "trials": 4,
+      "status": {
+        "rejected": 4
+      },
+      "archive": "f4d5dd3d12ceb5b26f63cec8a4d6092bd681a83564954489d2601300e6bc5c02"
+    },
+    "uniform_s4": {
+      "trials": 4,
+      "status": {
+        "rejected": 3,
+        "accepted": 1
+      },
+      "archive": "557ceeb8fe8d72af19ad2eff414ab7c48ad6abe9a2ba2f3fabd29431dfd3a6de"
+    },
+    "uniform_s5": {
+      "trials": 4,
+      "status": {
+        "accepted": 1,
+        "rejected": 3
+      },
+      "archive": "9ea8bd6b34f47e7e302365bbdfea15bacaf9f22de4e9b3ef2fa9433dd68b95ee"
+    },
+    "v2_s0": {
+      "trials": 2,
+      "status": {
+        "rejected": 1,
+        "invalid": 1
+      },
+      "archive": "876222653e6f77ce44b8e4c0f64e9fa27d8d3c2effec330134ddaf9c231108a1"
+    },
+    "v2_s1": {
+      "trials": 0,
+      "status": {},
+      "archive": "b2e6a8f1b7925683ea21f05e6e80bcf1c22a54e7ae71f08b2b98b83db7d2d846"
+    },
+    "v2_s2": {
+      "trials": 2,
+      "status": {
+        "rejected": 1,
+        "invalid": 1
+      },
+      "archive": "9218652960036ab933a5f2d29e3bb69082841c121dfcaa46a27234a8617b0fc3"
+    },
+    "v2_s3": {
+      "trials": 1,
+      "status": {
+        "rejected": 1
+      },
+      "archive": "de121a537fe96054f1dc54cdb9956c2709d3d5cbd5291716e3e2490cd0cae21e"
+    },
+    "v2_s4": {
+      "trials": 2,
+      "status": {
+        "invalid": 2
+      },
+      "archive": "7b476eddbb87203812584681f9f81b0b7fa80af765f6afab1bf681e18ced38af"
+    },
+    "v2_s5": {
+      "trials": 1,
+      "status": {
+        "rejected": 1
+      },
+      "archive": "6af539d45aa61f4be223eb452dda0c10788f6bd605c3cad1e473a19de4866218"
+    },
+    "v3_s0": {
+      "trials": 3,
+      "status": {
+        "accepted": 2,
+        "rejected": 1
+      },
+      "archive": "adf978a30b725756ee161ac60feed3b7d92ada81058a50dcac5c20d54eb10280"
+    },
+    "v3_s1": {
+      "trials": 3,
+      "status": {
+        "accepted": 1,
+        "rejected": 2
+      },
+      "archive": "5c7e622db466d51e4108c1122ad9fc4acb69cfb93b0b94cfd93e061441682e0f"
+    },
+    "v3_s2": {
+      "trials": 2,
+      "status": {
+        "accepted": 2
+      },
+      "archive": "577a8db307b0361d11e59cfe6830ad8f1e9205c07dc31f71df678ad7bb564258"
+    },
+    "v3_s3": {
+      "trials": 2,
+      "status": {
+        "accepted": 1,
+        "rejected": 1
+      },
+      "archive": "dc7505bb73d8eb20a00aa24de37113fb3e325867628b28c942f42486d8f3214f"
+    },
+    "v3_s4": {
+      "trials": 2,
+      "status": {
+        "accepted": 1,
+        "rejected": 1
+      },
+      "archive": "12737af15f88482650ee8108df97a809275e607bafa262134c27ce474c19c187"
+    },
+    "v3_s5": {
+      "trials": 2,
+      "status": {
+        "accepted": 1,
+        "rejected": 1
+      },
+      "archive": "b04aa7563af3d23b53cb8d059ca48f87885cd742aa68244c73928618efbf7e98"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+exp_name: full
+seed: 0
+baseline_recipe: recipes/baseline.py
+strategy_init: strategy/initial_strategy.md
+
+data:
+  dataset: MOSI
+  path: data/MOSI/aligned_50.pkl
+
+eval:
+  objective: acc2_f1
+  seeds: [0, 1, 2]
+  max_epochs: 60
+  time_limit_per_seed: 300
+  max_params: 20000000
+  device: auto
+  timeout: 1800
+  threads: 1
+  require_isolation: false
+
+loop:
+  iterations: 30
+  max_repairs: 1
+  accept_k: 1.0
+  accept_min_delta: 0.3
+  parent_tau: 1.0
+  history_len: 12
+
+improver:
+  type: llm
+  feedback: full
+
+meta:
+  enabled: true
+  every: 5
+  score_cap: 92.0
+  min_headroom: 2.0
+  w_accept: 0.5
+  w_norm_delta: 0.5
+  w_invalid: 0.5
+  stale_decay: 0.85
+  max_invalid_rate: 0.40
+  max_invalid_jump: 0.25
+
+llm:
+  provider: openai
+  base_url: http://localhost:8000/v1
+  api_key: EMPTY
+  model: improver
+  temperature: 0.7
+  max_tokens: 8192
+  timeout: 900
+  extra_body: {}
+  model_revision: unspecified
+
+search_space:
+  lr: [0.0001, 0.0003, 0.001, 0.003]
+  weight_decay: [0.0, 0.00001, 0.0001, 0.001]
+  batch_size: [16, 32, 64]
+  hidden_t: [64, 128, 256]
+  hidden_a: [8, 16, 32]
+  hidden_v: [16, 32, 64]
+  hidden_fusion: [64, 128, 256]
+  dropout: [0.0, 0.1, 0.2, 0.3, 0.5]

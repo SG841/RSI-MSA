@@ -1,0 +1,38 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "model_hash_manifest": "752c2e2c472eebf7c3669b834db552a45ace5fdbbea8d83556bc8fa62dfdd87d",
+  "backend": "vLLM 0.22.0+cu129",
+  "accelerator": "1 x NVIDIA H100 80 GB",
+  "mode": "loopback, single sequence, eager, prefix cache disabled",
+  "log_sha256": "70e8df4a82cb345b1f4b192567da88c6b4f4d0a970dfe9d5d2ce932186d3bb9a",
+  "http_status_counts": {
+    "200": 623
+  },
+  "by_experiment": {
+    "primary": {
+      "calls": 398,
+      "prompt_tokens": 1242116,
+      "completion_tokens": 412327
+    },
+    "initial_policy_followup": {
+      "calls": 138,
+      "prompt_tokens": 474894,
+      "completion_tokens": 136912
+    },
+    "pilots": {
+      "calls": 12,
+      "prompt_tokens": 28039,
+      "completion_tokens": 19870
+    },
+    "synthetic": {
+      "calls": 38,
+      "prompt_tokens": 117833,
+      "completion_tokens": 36228
+    },
+    "paired_policy": {
+      "calls": 37,
+      "prompt_tokens": 143229,
+      "completion_tokens": 42075
+    }
+  }
+}

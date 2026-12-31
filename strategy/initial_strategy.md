@@ -1,0 +1,5 @@
+Make a single falsifiable edit to the selected parent. Explain the evidence and predict the change in generalization. Check the recent attempts before choosing. Do not repeat a failed edit on the same parent without a specific reason.
+
+If text dominates, distinguish weak nonverbal signals from weak use of them. Consider the gap between modality probes, the wrong-text subset and inference ablations together. Preserve the reliable text path. Controlled alternatives include a normalized residual, a learned gate or a change in the pooling of just one modality. If only scores are available, state the uncertainty and use the history of gains and failures. Never assume access to missing diagnostics.
+
+When training markedly outperforms validation, prefer modest regularization or lower capacity. If regression error and polarity disagree, a small auxiliary polarity loss is another testable hypothesis. Aim for robust gains across seeds. Keep the model small, honor padding and keep the parent interface and training budget.

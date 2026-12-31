@@ -1,0 +1,79 @@
+{
+  "sha256": "3bdd8ca61f3acd6a6c5a753f2c2b1d6d65bf15c57dde7e816c5b38e6e22d750e",
+  "size": 23212244,
+  "audits": [
+    {
+      "run": "v3_s0",
+      "nodes": 31,
+      "versions": 6,
+      "messages": 40,
+      "final": 2,
+      "checked_data": false,
+      "source_changes": []
+    },
+    {
+      "run": "v3_s1",
+      "nodes": 31,
+      "versions": 6,
+      "messages": 39,
+      "final": 2,
+      "checked_data": false,
+      "source_changes": []
+    },
+    {
+      "run": "v3_s2",
+      "nodes": 31,
+      "versions": 6,
+      "messages": 37,
+      "final": 2,
+      "checked_data": false,
+      "source_changes": []
+    },
+    {
+      "run": "v3_s3",
+      "nodes": 31,
+      "versions": 6,
+      "messages": 40,
+      "final": 2,
+      "checked_data": false,
+      "source_changes": []
+    },
+    {
+      "run": "v3_s4",
+      "nodes": 31,
+      "versions": 6,
+      "messages": 39,
+      "final": 2,
+      "checked_data": false,
+      "source_changes": []
+    },
+    {
+      "run": "v3_s5",
+      "nodes": 31,
+      "versions": 6,
+      "messages": 43,
+      "final": 2,
+      "checked_data": false,
+      "source_changes": []
+    }
+  ],
+  "seals": {
+    "v3_s0/summary.json": "cde38786331eff99234fa7eb64d34c3748caa344d40a9015621649036ea5fdc1",
+    "v3_s0/final_test.json": "3e021465626d1254f0db1b82cb6c316d21e55bb363efc1421c51077dcda1dacd",
+    "v3_s1/summary.json": "fa0d86d6dac92373733dbd9656038f00129d8c7d9ed38822837959d8a0d82c51",
+    "v3_s1/final_test.json": "99b32375f026aac54de089ad275ecf1908c732ddfac1a4eaaddfbb951d426ca3",
+    "v3_s2/summary.json": "ee30df9b6911c144649b318fa0e3439bb94ea64d869422bbaee04463e68eb366",
+    "v3_s2/final_test.json": "6bed6ab519165c4b7264cbcedf166e4ef1cc5751abb55a034e6bbb3e3f3483e1",
+    "v3_s3/summary.json": "93aad281ab556e382e4d397cbd92723d592f6e27fbc6f088f1c36bbb21126740",
+    "v3_s3/final_test.json": "984be54f84994a080522eb50176ce4c4e8021a5c1dafb41538bb7c71327083f5",
+    "v3_s4/summary.json": "fc2a983783d7529fc9db607fbcb39182934e70e9ef9ceed9241bf74d993f532b",
+    "v3_s4/final_test.json": "c1bebd5b649c08054d238330d7afa11c181bcbeecf247b66ccc9c01ae1ab1803",
+    "v3_s5/summary.json": "64dafa854e369f679969f28f16efcb3c713c255e98164e30b73dc5d410d406e4",
+    "v3_s5/final_test.json": "3d7f097e57d3c25c144e8e50911066e14acd1dab42d77d4869ae2622344f3a16"
+  },
+  "probes": [],
+  "sensitivity": [],
+  "loss": [],
+  "noise": [],
+  "components": []
+}

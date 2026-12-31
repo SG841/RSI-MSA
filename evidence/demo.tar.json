@@ -1,0 +1,27 @@
+{
+  "sha256": "643b2a2a956199099016c1d657ab4687cab83a4b5e733672d5f22bcf70d58155",
+  "size": 197224,
+  "audits": [
+    {
+      "run": "demo",
+      "nodes": 13,
+      "versions": 4,
+      "messages": 21,
+      "final": 1,
+      "checked_data": false,
+      "source_changes": []
+    },
+    {
+      "run": "demo_guided",
+      "nodes": 13,
+      "versions": 4,
+      "messages": 17,
+      "final": 4,
+      "checked_data": false,
+      "source_changes": []
+    }
+  ],
+  "probes": [],
+  "sensitivity": [],
+  "loss": []
+}

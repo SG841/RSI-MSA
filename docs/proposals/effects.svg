@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="320" viewBox="0 0 940 320">
+<title>相同测试视频上的配对分差与重采样区间</title>
+<g font-family="Liberation Serif, LocalCJK, Noto Serif CJK SC, serif" font-size="17">
+<path d="M189.00 40.00L189.00 283.00" stroke="#ced8e0" stroke-width="1"/>
+<text x="189.00" y="306.00" text-anchor="middle" fill="#1b2d42" font-weight="400">−4.2</text>
+<path d="M294.50 40.00L294.50 283.00" stroke="#ced8e0" stroke-width="1"/>
+<text x="294.50" y="306.00" text-anchor="middle" fill="#1b2d42" font-weight="400">−2.1</text>
+<path d="M400.00 40.00L400.00 283.00" stroke="#1b2d42" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="400.00" y="306.00" text-anchor="middle" fill="#1b2d42" font-weight="400">0</text>
+<path d="M505.50 40.00L505.50 283.00" stroke="#ced8e0" stroke-width="1"/>
+<text x="505.50" y="306.00" text-anchor="middle" fill="#1b2d42" font-weight="400">2.1</text>
+<path d="M611.00 40.00L611.00 283.00" stroke="#ced8e0" stroke-width="1"/>
+<text x="611.00" y="306.00" text-anchor="middle" fill="#1b2d42" font-weight="400">4.2</text>
+<path d="M199.00 18.00L234.00 18.00" stroke="#24476e" stroke-width="2.5"/>
+<circle cx="217.00" cy="18.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<text x="245.00" y="24.00" text-anchor="start" fill="#24476e" font-weight="700">视频与两类种子</text>
+<path d="M425.00 18.00L460.00 18.00" stroke="#056d6b" stroke-width="2.5"/>
+<circle cx="443.00" cy="18.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="471.00" y="24.00" text-anchor="start" fill="#056d6b" font-weight="700">仅重采样视频</text>
+<text x="780.00" y="24.00" text-anchor="middle" fill="#24476e" font-weight="700">分差与三维 95% 区间</text>
+<text x="158.00" y="66.00" text-anchor="end" fill="#1b2d42" font-weight="700">V3 − 根节点</text>
+<path d="M452.78 54.00L605.93 54.00" stroke="#24476e" stroke-width="2.5"/>
+<path d="M452.78 50.00L452.78 58.00" stroke="#24476e" stroke-width="2"/>
+<path d="M605.93 50.00L605.93 58.00" stroke="#24476e" stroke-width="2"/>
+<circle cx="530.14" cy="54.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<path d="M469.20 66.00L592.45 66.00" stroke="#056d6b" stroke-width="2.5"/>
+<path d="M469.20 62.00L469.20 70.00" stroke="#056d6b" stroke-width="2"/>
+<path d="M592.45 62.00L592.45 70.00" stroke="#056d6b" stroke-width="2"/>
+<circle cx="530.14" cy="66.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="717.00" y="66.00" text-anchor="end" fill="#24476e" font-weight="700">+2.591</text>
+<text x="920.00" y="66.00" text-anchor="end" fill="#1b2d42" font-weight="400">[+1.051, +4.099]</text>
+<text x="158.00" y="106.00" text-anchor="end" fill="#1b2d42" font-weight="700">V3 − V2 原终点</text>
+<path d="M432.01 94.00L583.45 94.00" stroke="#24476e" stroke-width="2.5"/>
+<path d="M432.01 90.00L432.01 98.00" stroke="#24476e" stroke-width="2"/>
+<path d="M583.45 90.00L583.45 98.00" stroke="#24476e" stroke-width="2"/>
+<circle cx="508.44" cy="94.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<path d="M450.65 106.00L569.40 106.00" stroke="#056d6b" stroke-width="2.5"/>
+<path d="M450.65 102.00L450.65 110.00" stroke="#056d6b" stroke-width="2"/>
+<path d="M569.40 102.00L569.40 110.00" stroke="#056d6b" stroke-width="2"/>
+<circle cx="508.44" cy="106.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="717.00" y="106.00" text-anchor="end" fill="#24476e" font-weight="700">+2.159</text>
+<text x="920.00" y="106.00" text-anchor="end" fill="#1b2d42" font-weight="400">[+0.637, +3.652]</text>
+<text x="158.00" y="146.00" text-anchor="end" fill="#1b2d42" font-weight="700">V3 − V2 复跑</text>
+<path d="M417.77 134.00L557.28 134.00" stroke="#24476e" stroke-width="2.5"/>
+<path d="M417.77 130.00L417.77 138.00" stroke="#24476e" stroke-width="2"/>
+<path d="M557.28 130.00L557.28 138.00" stroke="#24476e" stroke-width="2"/>
+<circle cx="487.02" cy="134.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<path d="M431.93 146.00L544.92 146.00" stroke="#056d6b" stroke-width="2.5"/>
+<path d="M431.93 142.00L431.93 150.00" stroke="#056d6b" stroke-width="2"/>
+<path d="M544.92 142.00L544.92 150.00" stroke="#056d6b" stroke-width="2"/>
+<circle cx="487.02" cy="146.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="717.00" y="146.00" text-anchor="end" fill="#24476e" font-weight="700">+1.732</text>
+<text x="920.00" y="146.00" text-anchor="end" fill="#1b2d42" font-weight="400">[+0.354, +3.131]</text>
+<text x="158.00" y="186.00" text-anchor="end" fill="#1b2d42" font-weight="400">V3 − 仅改提案</text>
+<path d="M332.63 174.00L411.15 174.00" stroke="#24476e" stroke-width="2.5"/>
+<path d="M332.63 170.00L332.63 178.00" stroke="#24476e" stroke-width="2"/>
+<path d="M411.15 170.00L411.15 178.00" stroke="#24476e" stroke-width="2"/>
+<circle cx="373.81" cy="174.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<path d="M353.72 186.00L393.62 186.00" stroke="#056d6b" stroke-width="2.5"/>
+<path d="M353.72 182.00L353.72 190.00" stroke="#056d6b" stroke-width="2"/>
+<path d="M393.62 182.00L393.62 190.00" stroke="#056d6b" stroke-width="2"/>
+<circle cx="373.81" cy="186.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="717.00" y="186.00" text-anchor="end" fill="#24476e" font-weight="700">−0.521</text>
+<text x="920.00" y="186.00" text-anchor="end" fill="#1b2d42" font-weight="400">[−1.341, +0.222]</text>
+<text x="158.00" y="226.00" text-anchor="end" fill="#1b2d42" font-weight="400">V3 − 仅放宽</text>
+<path d="M432.16 214.00L563.09 214.00" stroke="#24476e" stroke-width="2.5"/>
+<path d="M432.16 210.00L432.16 218.00" stroke="#24476e" stroke-width="2"/>
+<path d="M563.09 210.00L563.09 218.00" stroke="#24476e" stroke-width="2"/>
+<circle cx="497.11" cy="214.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<path d="M444.17 226.00L551.60 226.00" stroke="#056d6b" stroke-width="2.5"/>
+<path d="M444.17 222.00L444.17 230.00" stroke="#056d6b" stroke-width="2"/>
+<path d="M551.60 222.00L551.60 230.00" stroke="#056d6b" stroke-width="2"/>
+<circle cx="497.11" cy="226.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="717.00" y="226.00" text-anchor="end" fill="#24476e" font-weight="700">+1.933</text>
+<text x="920.00" y="226.00" text-anchor="end" fill="#1b2d42" font-weight="400">[+0.640, +3.246]</text>
+<text x="158.00" y="266.00" text-anchor="end" fill="#1b2d42" font-weight="400">V3 − 随机编辑</text>
+<path d="M347.49 254.00L461.44 254.00" stroke="#24476e" stroke-width="2.5"/>
+<path d="M347.49 250.00L347.49 258.00" stroke="#24476e" stroke-width="2"/>
+<path d="M461.44 250.00L461.44 258.00" stroke="#24476e" stroke-width="2"/>
+<circle cx="404.46" cy="254.00" r="5" stroke="#24476e" stroke-width="2.5" fill="#24476e"/>
+<path d="M363.81 266.00L447.15 266.00" stroke="#056d6b" stroke-width="2.5"/>
+<path d="M363.81 262.00L363.81 270.00" stroke="#056d6b" stroke-width="2"/>
+<path d="M447.15 262.00L447.15 270.00" stroke="#056d6b" stroke-width="2"/>
+<circle cx="404.46" cy="266.00" r="5" stroke="#056d6b" stroke-width="2.5" fill="white"/>
+<text x="717.00" y="266.00" text-anchor="end" fill="#24476e" font-weight="700">+0.089</text>
+<text x="920.00" y="266.00" text-anchor="end" fill="#1b2d42" font-weight="400">[−1.045, +1.223]</text>
+</g></svg>

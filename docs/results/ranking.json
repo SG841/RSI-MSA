@@ -1,0 +1,15 @@
+{
+  "all_windows": 36,
+  "updates": 30,
+  "post_bootstrap_updates": 24,
+  "positive_history": 3,
+  "rollback": 11,
+  "hard_guard": 3,
+  "fallback": 6,
+  "changed": {
+    "no_decay": 0,
+    "fixed_headroom": 0,
+    "no_hard_guard": 0,
+    "rate_only": 8
+  }
+}

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>反馈与采纳机制复测 · RSI-MSA</title>
+<style>
+:root{--ink:#182b3d;--dim:#516478;--line:#d4dfe7;--navy:#184579;--teal:#006c5c;--orange:#a73a1e;--pale:#edf3f8;--bg:#f2f5f7;--paper:white;--ok:#e2f4ee;--fail:#fceeea}
+*{box-sizing:border-box}body{margin:0;font:15px/1.58 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:auto;padding:30px 26px 48px}
+h1,h2,h3,p{margin:0}h1{font-size:29px;line-height:1.35;letter-spacing:-.02em}h2{font-size:19px}h3{font-size:16px}
+header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header{margin-bottom:20px}.sub,small,footer{color:var(--dim);font-size:13px}.brand{font-size:12px;font-weight:750;letter-spacing:.13em;color:var(--navy);margin-bottom:4px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 23px;margin:0 0 16px;min-width:0}
+button,select{font:inherit;border-radius:6px;color:var(--navy);background:var(--paper);border:1px solid var(--line);cursor:pointer;padding:6px 10px;max-width:100%}
+button:hover,select:hover{border-color:var(--navy);background:var(--pale)}button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+button:disabled{opacity:.55;cursor:auto}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d2942a;outline-offset:3px}
+.group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}strong{font-weight:650}
+#verdict{font-weight:650;color:var(--navy);font-size:16px}
+.scroll{overflow:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}
+th{font-size:13px;font-weight:550;color:var(--dim);border-bottom:1px solid var(--line);background:var(--pale)}
+td,th{padding:7px 10px}tbody tr+tr{border-top:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+.pos{color:var(--teal)}.neg{color:var(--orange)}
+.ci{display:grid;grid-template-columns:9em minmax(140px,1fr) 16em 14.6em;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.axis{position:relative;height:21px;background:linear-gradient(0deg,transparent 48%,var(--line) 48%,var(--line) 52%,transparent 52%)}
+.axis:before{content:"";position:absolute;left:50%;height:100%;border-left:1px dashed var(--dim)}
+.axis i{position:absolute;height:3px;top:9px;background:var(--navy)}.axis b{position:absolute;width:11px;height:11px;top:5px;border-radius:50%;background:var(--navy);transform:translateX(-50%)}
+.ci div:last-child,.ci .stat{text-align:right}
+#compares{margin:8px 0}#detail{scroll-margin-top:12px}.rule{border:0;border-top:1px solid var(--line);margin:17px 0}
+#strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:12px 0}
+#strip .window{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+#strip button{border-radius:4px;padding:5px 0;font-size:13px;line-height:1.35;min-height:34px;color:var(--ink)}
+#strip button[aria-current=true]{outline:2px solid var(--navy);outline-offset:1px;font-weight:700}
+#strip .accepted{background:var(--ok);color:var(--teal);font-weight:700}#strip .invalid{background:var(--fail);color:var(--orange)}
+#strip .rejected{background:var(--pale)}#strip small{font-size:12px;display:block;margin:2px 0 4px}
+#title{font-size:21px}.note{margin:8px 0;color:var(--dim);overflow-wrap:anywhere}
+#reason{border-left:3px solid var(--navy);padding:5px 12px;background:var(--pale);margin:10px 0}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:18px}.details>div{min-width:0}
+summary{font-weight:550;cursor:pointer;color:var(--navy);padding:10px 0}details{border-top:1px solid var(--line)}
+pre{font:13px/1.65 "Liberation Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:490px;overflow:auto;margin:0 0 14px;padding:14px;background:var(--pale);border-radius:6px}
+[hidden]{display:none!important}#candidate{padding:5px 0 12px}#criteria{margin-top:8px}
+@media(max-width:890px){#strip{grid-template-columns:repeat(3,minmax(0,1fr))}.ci{grid-template-columns:8em 1fr 14em}.ci div:last-child{grid-column:2/4;font-size:12px}.ci .stat{font-size:12px}}
+@media(max-width:650px){main{padding:20px 12px}section{padding:14px}h1{font-size:23px}.details{grid-template-columns:1fr;gap:6px}
+#strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.ci{grid-template-columns:1fr 1.2fr;gap:2px 4px}
+.ci .stat{font-size:13px;grid-column:1/3}.ci div:last-child{grid-column:1/3}.row{gap:8px}button,select{font-size:14px;padding:6px 8px}#chooser{width:100%}#title{font-size:18px}}
+@media(prefers-color-scheme:dark){:root{--ink:#e6edf5;--dim:#b5c3cf;--line:#364b5b;--paper:#192532;--bg:#101a25;--pale:#223447;--navy:#a8cdf8;--teal:#8fdfc9;--orange:#ffad90;--ok:#123f38;--fail:#472921}button[aria-pressed=true]{color:#0e1925}}
+</style>
+</head>
+<body><main>
+<header><div><div class="brand">RSI-MSA　 /　 CMU-MOSI</div><h1>反馈与采纳机制复测</h1>
+<p class="sub">主实验 540 轮　·　跨搜索反馈探索 180 轮　·　另附首版历史对照</p></div>
+<button id="history">核对首版第 10 轮 ↘</button></header>
+<section>
+<div class="row"><h2>主实验的测试表现</h2>
+<div class="group"><button id="primary" aria-pressed="true">新种子 2000–2019</button><button id="bridge" aria-pressed="false">原种子 100–104</button></div></div>
+<p id="verdict" style="margin-top:10px"></p>
+<div class="scroll"><table id="outcomes"></table></div>
+<h3>新版相对各对照的分差</h3>
+<div id="compares"></div>
+<p id="criteria" class="sub"></p>
+<details style="margin-top:14px"><summary>逐次搜索的终点与测试分差</summary><p class="sub">表中每项是该组终点减去同批种子根节点的测试分差。选择分差可查看该次搜索。</p><div class="scroll"><table id="paired"></table></div></details>
+<details><summary>筛选与训练成本</summary><div class="scroll"><table id="cost"></table></div><p class="sub">各组 180 轮。重复指与同次搜索中的更早节点在全部验证输出上逐值相同。训练轮数含根节点以及已完整记录的有效候选。历史对照不并入新组。</p></details>
+</section>
+<section>
+<div class="row"><h2>探索组 · 跨搜索反馈</h2><button id="explore">查看探索组轨迹 ↘</button></div>
+<p class="note">初始策略汇总已完成的六条搜索的验证经验，每个候选用 32 个种子评估。该组由主实验早期发现启发，计算预算更高，单独比较。</p>
+<div class="scroll"><table id="extended"></table></div>
+<p class="sub" id="memoryNote"></p>
+</section>
+<section id="detail">
+<div class="row"><h2>逐轮核查</h2><select id="chooser" aria-label="选择搜索"></select></div>
+<div class="row" style="margin:10px 0 0"><span id="trajectory" class="sub"></span>
+<div class="group"><button id="start">根节点</button><button id="end">入选终点</button></div></div>
+<div id="strip"></div>
+<div class="row"><div class="sub"><span class="pos">✓ 接受</span>　· 拒绝　<span class="neg">× 无效</span>　每五轮评估一次策略</div>
+<div class="group"><button id="prev">← 上一轮</button><button id="next">下一轮 →</button></div></div>
+<hr class="rule">
+<div class="row"><h2 id="title"></h2><div class="group" id="path"></div></div>
+<p id="reason"></p>
+<div id="guardBox"><h3 id="gtitle"></h3><div class="scroll"><table id="guards"></table></div><p id="recheck" class="sub"></p></div>
+<p id="candidate" class="note"></p>
+<details><summary>各训练种子的验证表现与模态诊断</summary><div class="details"><div class="scroll"><table id="seed"></table></div>
+<div class="scroll"><table id="diag"></table><p class="sub">准确率只计非零标签。置零降幅为百分点，弱情感要求 0 &lt; |标签| &lt; 1。</p></div></div></details>
+<details><summary>代码差异与修复记录</summary><p id="claim" class="note"></p><div id="repairs"></div><pre id="source"></pre></details>
+<details><summary>提案前的反馈与策略正文</summary><p class="note" id="policy"></p><pre id="feedback"></pre><pre id="doc"></pre></details>
+</section>
+<footer>本页离线读取已封存的数据，所有得分先按训练种子计算。测试视频已用于首版实验，本次属于同一划分上的后续检验。</footer>
+</main>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>
+"use strict";
+const d=JSON.parse(document.getElementById("data").textContent), $=id=>document.getElementById(id);
+const names={root:"根节点",legacy:"旧版复跑",more:"仅增种子",robust:"新版",archived:"首版原始记录",memory:"跨搜索探索"};
+const labels={accepted:"接受",rejected:"拒绝",invalid:"无效"}, glyph={accepted:"✓",rejected:"·",invalid:"×"};
+const reasons={gain:"增益未过门槛",weak:"弱情感退化",mae:"MAE 超限",video:"删组不稳",confirmation:"复核增益不足",duplicate:"预测重复"};
+const fmt=(x,n=3)=>x==null?"—":x.toFixed(n), sign=x=>x==null?"—":(x>0?"+":"")+fmt(x);
+const arms=["legacy","more","robust"];
+let current,node;
+function element(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
+function button(label,action){const b=element("button",label);b.onclick=action;return b}
+function table(id,labels,rows){
+ const target=$(id), h=target.createTHead(), b=element("tbody");
+ target.replaceChildren(h,b);h.replaceChildren();
+ const r=h.insertRow();labels.forEach(t=>r.append(element("th",t)));
+ rows.forEach(row=>{const tr=b.insertRow();row.forEach(x=>{const c=tr.insertCell();if(x instanceof Node)c.append(x);else c.textContent=x})});
+}
+function changeBlock(key){
+ const a=d[key], main=key==="primary";
+ const m=d.memory[key];
+ table("extended",["探索组相对","测试 S","分差","三维 95% 区间","搜索胜次","训练种子胜次"],
+  ["root","legacy","robust","more"].map(arm=>{
+   const c=m.contrasts[arm];
+   return [names[arm],fmt(m.scores.score),sign(c.delta),"["+c.crossed.map(sign).join(", ")+"]",
+    c.search_wins+"/6",c.training_wins+"/"+a.training_seeds.length]
+  }));
+ $("memoryNote").textContent=(main?(m.stable_improvement?"达到":"未达到")+"相对根节点和旧版复跑的稳定提升判据。":"仅作原种子衔接检查。")+
+  "六个终点去重后有 "+d.memory.distinct_endpoint_files+" 份源码、"+m.distinct_predictions+" 组测试预测。";
+ $("primary").setAttribute("aria-pressed",main);$("bridge").setAttribute("aria-pressed",!main);
+ $("verdict").textContent=main?(a.stable_improvement?"对根节点和旧版复跑均达到预设的稳定提升判据":"尚未同时满足相对根节点与旧版复跑的稳定提升判据"):"衔接检查仅用于核对原有五个种子的表现，不参与主判决";
+ table("outcomes",["方法","测试 S","相对根节点","新验证 S","弱情感准确率","MAE","非根终点"],
+ ["root",...arms].map(k=>{const r=a.scores[k],diff=r.score-a.scores.root.score;
+ return [names[k],fmt(r.score),k==="root"?"—":sign(diff),fmt(r.valid),fmt(100*r.weak_acc,2)+"%",fmt(r.mae),k==="root"?"—":d.guards[k].endpoint_not_root+"/6"]}));
+ const pairs=["root","legacy","more"].map(k=>[k,a.contrasts["robust-"+k]]);
+ const scale=Math.max(.05,...pairs.flatMap(([,x])=>x.crossed.map(Math.abs)))*1.08;
+ const pct=x=>(50+50*x/scale)+"%";
+ $("compares").replaceChildren();
+ pairs.forEach(([k,x])=>{
+   const line=element("div",null,"ci"),axis=element("div",null,"axis");
+   const bar=element("i"),dot=element("b"),[lo,hi]=x.crossed;
+   bar.style.left=pct(lo); bar.style.width=(50*(hi-lo)/scale)+"%";dot.style.left=pct(x.delta);
+   axis.append(bar,dot);
+   line.append(element("strong","对"+names[k]),axis,element("div",sign(x.delta)+"　["+sign(lo)+", "+sign(hi)+"]","stat"),
+    element("div","搜索胜 "+x.search_wins+"/6 · 种子胜 "+x.training_wins+"/"+a.training_seeds.length,"sub"));
+   $("compares").append(line);
+ });
+ $("criteria").textContent="点为分差，横线为同时重采样视频、搜索种子与训练种子的 95% 区间。虚线为零。"+(main?"每项要求区间下界大于零，至少 4 次搜索和 14 个训练种子取得正增益。":"");
+ table("paired",["搜索种子",...arms.map(k=>names[k])],Array.from({length:6},(_,i)=>[i,...arms.map(k=>{
+  const r=d.runs.find(t=>t.arm===k&&t.searchSeed===i);
+  return button(sign(a.contrasts[k+"-root"].by_search[i])+" · #"+r.best,()=>jump(r,r.best))
+ })]));
+}
+function decision(n,parent){
+ const res=n.guard??n.recheck?.feedback;
+ $("guardBox").hidden=!res;
+ let verdict;
+ if(!parent)verdict="初始配方，默认作为可继续修改的父节点。";
+ else if(n.score==null)verdict="候选未完成评测，记录为无效。"+(n.error_type||"");
+ else {
+  const test=n.delta>n.threshold?"超过":"未超过";
+  verdict="相对 #"+parent.id+" 的验证分差为 "+sign(n.delta)+"，"+test+"门槛 "+fmt(n.threshold)+"。";
+  if(n.guard)verdict+=n.guard.blocked.length?"拦截原因包括"+n.guard.blocked.map(k=>reasons[k]).join("、")+"。":"配对增益及其余条件均通过。";
+ }
+ $("reason").textContent=verdict;
+ if(!res)return;
+ const old=n.recheck, diff=old?old.delta:n.delta, threshold=old?old.threshold:n.threshold;
+ $("gtitle").textContent=old?"原配方的 12 种子复核 · 仅供对照":"本轮采纳依据 · "+res.paired_deltas.length+" 个训练种子";
+ const checks=[
+ ["gain","配对平均分差",sign(diff),"高于 "+fmt(threshold)],
+ ["confirmation","其余 "+(res.paired_deltas.length-3)+" 个种子的平均差",sign(res.confirm_gain),"大于 0"],
+ ["weak","弱情感净纠错",res.weak.fixed+" − "+res.weak.broken+" = "+res.weak.net,"不小于 0"],
+ ["mae","验证 MAE 变化",sign(res.mae_change),"不超过 0.05"],
+ ["video","删一视频后仍提高",res.positive_deletions+" / "+res.delete_video_gains.length,"至少 8 / 10"],
+ ["duplicate","预测去重",res.duplicate_of==null?"未重复":"重复 #"+res.duplicate_of,"不与更早节点相同"]];
+ table("guards",["条件","观测值","规则","判定"],checks.map(([k,...r])=>{
+   const failed=res.blocked.includes(k);return [...r,element("strong",failed?"拦截":"通过",failed?"neg":"pos")]}));
+ $("recheck").textContent="前三个种子平均差 "+sign(res.pilot_gain)+"，共 "+res.seed_wins+"/"+res.paired_deltas.length+" 个种子提高。全部非零样本纠正 "+res.all.fixed+" 次，改错 "+res.all.broken+" 次。"+(old?"新规则会拒绝这项修改。原始三种子判决仍保留。":"策略评分使用的分差信号为 "+sign(res.policy_signal)+"。");
+}
+function jump(r,i){choose(r,i);$("detail").scrollIntoView({block:"start"})}
+function choose(r,i,locationUpdate=true){
+ current=r;node=i; const n=r.rows[i],p=r.rows[n.parent_id];
+ $("chooser").value=r.name;
+ $("prev").disabled=i===0;$("next").disabled=i===r.rows.length-1;
+ $("trajectory").textContent=names[r.arm]+"　·　"+r.seeds.length+" 个训练种子　·　验证入选谱系 "+r.chain.map(k=>"#"+k).join(" → ");
+ $("strip").replaceChildren();
+ r.policy.forEach(m=>{
+  const box=element("div"), group=element("div",null,"window");
+  box.append(element("small","v"+m.version+"　"+m.first+"–"+m.last+" 轮"),group);
+  for(let j=m.first;j<=m.last;j++){
+    const row=r.rows[j],b=button(glyph[row.status]+j,()=>choose(r,j));
+    b.className=row.status;b.setAttribute("aria-current",j===i);
+    b.title="#"+j+"　"+labels[row.status]+"　"+fmt(row.score);b.setAttribute("aria-label",b.title);
+    group.append(b);
+  }
+  $("strip").append(box);
+ });
+ $("title").textContent="#"+i+"　"+(i?labels[n.status]:"初始模型")+"　"+fmt(n.score);
+ $("path").replaceChildren(element("small","当前谱系"));
+ const chain=[];for(let x=n;x;x=r.rows[x.parent_id])chain.unshift(x.id);
+ chain.forEach((j,k)=>{if(k)$("path").append(" → ");const b=button("#"+j,()=>choose(r,j));b.disabled=j===i;$("path").append(b)});
+ decision(n,p);
+ $("candidate").textContent=i?"提案自述　"+(n.change_summary||"无"):"晚期融合基线";
+ table("seed",["训练种子","父节点","本轮","变化"],r.seeds.map((s,k)=>[s,fmt(p?.scores?.[k]),fmt(n.scores?.[k]),p&&n.scores?sign(n.scores[k]-p.scores[k]):"—"]));
+ const diagnostics=[["MAE",v=>fmt(v.mae)],["弱情感准确率",v=>fmt(100*v.subsets["weak_|y|<1"][1],2)+"%"],
+  ["文本探针误判组准确率",v=>fmt(100*v.subsets.text_misleading[1],2)+"%"],
+  ["文本置零降幅",v=>fmt(100*v.drops.drop_text,2)],["音频置零降幅",v=>fmt(100*v.drops.drop_audio,2)],["视觉置零降幅",v=>fmt(100*v.drops.drop_vision,2)]];
+ table("diag",["诊断","父节点","本轮"],diagnostics.map(([key,f])=>[key,p?f(p):"—",n.scores?f(n):"—"]));
+ $("claim").textContent=i?"提案假设　"+(n.hypothesis||"无"):"基线源码";
+ $("repairs").replaceChildren();
+ n.repairs.forEach((x,j)=>{
+  const block=element("details");
+  block.append(element("summary","修复 "+(j+1)+"　"+n.attempt_errors[j]),element("p",x.message,"note"),element("pre",x.diff));
+  $("repairs").append(block)
+ });
+ $("source").textContent=n.patch+(n.error?"\n"+n.error:"");
+ const prev=r.policy[n.strategy_version-1];
+ $("policy").textContent=i===0?"根节点没有调用改进器。":!prev?"本轮使用初始策略。":"本轮使用 v"+n.strategy_version+"，"+(prev.reverted?"回退到":"选择")+" v"+prev.incumbent+
+ (prev.parse_ok?" 为基底并改写。":"，因解析失败直接沿用原文。");
+ $("feedback").hidden=!n.evidence;$("feedback").textContent=n.evidence?"MEASURED PARENT STATE"+n.evidence:"";
+ $("doc").textContent=i?r.strategy[n.strategy_version]:"";
+ $("doc").hidden=!i;
+ if(locationUpdate)history.replaceState(null,"","#"+r.name+"/"+i);
+}
+d.runs.forEach(r=>$("chooser").add(new Option(names[r.arm]+" · 搜索种子 "+r.searchSeed+" ("+r.name+")",r.name)));
+$("chooser").onchange=e=>{const r=d.runs.find(row=>row.name===e.target.value);choose(r,r.best||1)};
+$("prev").onclick=()=>choose(current,node-1);$("next").onclick=()=>choose(current,node+1);
+$("start").onclick=()=>choose(current,0);$("end").onclick=()=>choose(current,current.best);
+$("history").onclick=()=>jump(d.runs.find(r=>r.arm==="archived"),10);
+$("explore").onclick=()=>{const m=d.runs.find(r=>r.arm==="memory"&&r.best)||d.runs.find(r=>r.arm==="memory");jump(m,m.best||1)};
+$("primary").onclick=()=>changeBlock("primary");$("bridge").onclick=()=>changeBlock("bridge");
+table("cost",["方法","接受","拒绝","无效","重复输出","训练 epoch","模型请求"],arms.map(k=>{
+ const g=d.guards[k];return [names[k],g.decisions.accepted||0,g.decisions.rejected||0,g.decisions.invalid||0,g.repeats,g.epochs,g.calls]}));
+changeBlock("primary");
+function openHash(){
+ const [name,id]=location.hash.slice(1).split("/");
+ const run=d.runs.find(t=>t.name===name);
+ if(run&&/^\d+$/.test(id)&&Number(id)<run.rows.length){choose(run,Number(id),false);$("detail").scrollIntoView();return}
+ const focus=d.runs.find(t=>t.arm==="robust"&&t.best>0)||d.runs.find(t=>t.arm==="robust");
+ choose(focus,focus.best||1,false)
+}
+openHash();window.addEventListener("hashchange",openHash);
+</script>
+</body></html>

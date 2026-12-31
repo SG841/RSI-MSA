@@ -1,0 +1,126 @@
+{
+  "0-6": {
+    "all": {
+      "cases": 216,
+      "fixed": 113,
+      "broken": 93,
+      "net": 20,
+      "positive_net": 12,
+      "negative_net": 8,
+      "parent_accuracy": 0.8337191358024691,
+      "child_accuracy": 0.8414351851851852
+    },
+    "text_misleading": {
+      "cases": 62,
+      "fixed": 69,
+      "broken": 57,
+      "net": 12,
+      "positive_net": -1,
+      "negative_net": 13,
+      "parent_accuracy": 0.5443548387096774,
+      "child_accuracy": 0.5604838709677419
+    },
+    "text_reliable": {
+      "cases": 154,
+      "fixed": 44,
+      "broken": 36,
+      "net": 8,
+      "positive_net": 13,
+      "negative_net": -5,
+      "parent_accuracy": 0.9502164502164502,
+      "child_accuracy": 0.9545454545454546
+    },
+    "tv_conflict": {
+      "cases": 92,
+      "fixed": 61,
+      "broken": 54,
+      "net": 7,
+      "positive_net": 2,
+      "negative_net": 5,
+      "parent_accuracy": 0.7835144927536232,
+      "child_accuracy": 0.7898550724637681
+    },
+    "weak_|y|<1": {
+      "cases": 57,
+      "fixed": 39,
+      "broken": 34,
+      "net": 5,
+      "positive_net": 0,
+      "negative_net": 5,
+      "parent_accuracy": 0.7178362573099415,
+      "child_accuracy": 0.7251461988304093
+    },
+    "strong_|y|>=2": {
+      "cases": 82,
+      "fixed": 23,
+      "broken": 8,
+      "net": 15,
+      "positive_net": 9,
+      "negative_net": 6,
+      "parent_accuracy": 0.9004065040650406,
+      "child_accuracy": 0.915650406504065
+    }
+  },
+  "6-7": {
+    "all": {
+      "cases": 216,
+      "fixed": 79,
+      "broken": 92,
+      "net": -13,
+      "positive_net": 14,
+      "negative_net": -27,
+      "parent_accuracy": 0.8414351851851852,
+      "child_accuracy": 0.8364197530864198
+    },
+    "text_misleading": {
+      "cases": 62,
+      "fixed": 49,
+      "broken": 56,
+      "net": -7,
+      "positive_net": 13,
+      "negative_net": -20,
+      "parent_accuracy": 0.5604838709677419,
+      "child_accuracy": 0.5510752688172043
+    },
+    "text_reliable": {
+      "cases": 154,
+      "fixed": 30,
+      "broken": 36,
+      "net": -6,
+      "positive_net": 1,
+      "negative_net": -7,
+      "parent_accuracy": 0.9545454545454546,
+      "child_accuracy": 0.9512987012987013
+    },
+    "tv_conflict": {
+      "cases": 92,
+      "fixed": 43,
+      "broken": 44,
+      "net": -1,
+      "positive_net": 9,
+      "negative_net": -10,
+      "parent_accuracy": 0.7898550724637681,
+      "child_accuracy": 0.7889492753623188
+    },
+    "weak_|y|<1": {
+      "cases": 57,
+      "fixed": 28,
+      "broken": 29,
+      "net": -1,
+      "positive_net": 4,
+      "negative_net": -5,
+      "parent_accuracy": 0.7251461988304093,
+      "child_accuracy": 0.7236842105263158
+    },
+    "strong_|y|>=2": {
+      "cases": 82,
+      "fixed": 14,
+      "broken": 16,
+      "net": -2,
+      "positive_net": 0,
+      "negative_net": -2,
+      "parent_accuracy": 0.915650406504065,
+      "child_accuracy": 0.9136178861788617
+    }
+  }
+}

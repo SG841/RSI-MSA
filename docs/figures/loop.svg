@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="284" viewBox="0 0 940 284" lang="zh-CN">
+  <title>配方逐轮筛选与提案策略逐窗改写</title>
+  <desc>父配方进入提案器，生成代码在固定评测器中从头训练。通过门槛的代码进入父节点集合，所有尝试的结果都反馈给策略改写器，决定下一窗口的提案条件。</desc>
+  <g fill="none" stroke="#23446c" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M829 56V16H609 M331 16H111V48 M209 104H242 M448 104H481 M687 104H720"/>
+  </g>
+  <path fill="#23446c" d="M104 45h14l-7 13z M239 97v14l13-7z M478 97v14l13-7z M717 97v14l13-7z"/>
+  <g fill="#f3f6fb" stroke="#23446c" stroke-width="1.6">
+    <rect x="13" y="56" width="196" height="98" rx="6"/>
+    <rect x="252" y="56" width="196" height="98" rx="6"/>
+    <rect x="491" y="56" width="196" height="98" rx="6"/>
+    <rect x="730" y="56" width="196" height="98" rx="6"/>
+  </g>
+  <path fill="#23446c" d="M13 90V62q0-6 6-6h184q6 0 6 6v28z M252 90V62q0-6 6-6h184q6 0 6 6v28z M491 90V62q0-6 6-6h184q6 0 6 6v28z M730 90V62q0-6 6-6h184q6 0 6 6v28z"/>
+  <g font-family="LocalCJK, Noto Sans CJK SC, sans-serif" font-size="17.5" text-anchor="middle">
+    <g font-weight="700" fill="white">
+      <text x="470" y="22" fill="#23446c">每轮更新　仅采纳的配方可继承</text>
+      <text x="111" y="80">抽取父节点</text>
+      <text x="350" y="80">生成候选配方</text>
+      <text x="589" y="80">固定评测器</text>
+      <text x="828" y="80">判决与归档</text>
+    </g>
+    <g fill="#162f4e" font-size="16.5">
+      <text x="111" y="115">验证分与子节点数</text>
+      <text x="111" y="139">共同决定采样权重</text>
+      <text x="350" y="115">父代码、诊断与策略</text>
+      <text x="350" y="139">报错后可修复一次</text>
+      <text x="589" y="115">三个种子从头训练</text>
+      <text x="589" y="139">返回分数与诊断</text>
+      <text x="828" y="115">接受、拒绝或无效</text>
+      <text x="828" y="139">保留输入与输出</text>
+    </g>
+    <path fill="none" stroke="#096c6a" stroke-width="2.5" d="M828 154v42 M730 239h-35 M491 239h-35 M350 203v-41"/>
+    <path fill="#096c6a" d="M821 192h14l-7 13z M699 232v14l-13-7z M460 232v14l-13-7z M343 166h14l-7-13z"/>
+    <g fill="#eff9f7" stroke="#096c6a" stroke-width="1.6">
+      <rect x="252" y="204" width="196" height="70" rx="6"/>
+      <rect x="491" y="204" width="196" height="70" rx="6"/>
+      <rect x="730" y="204" width="196" height="70" rx="6"/>
+    </g>
+    <g font-weight="700" fill="#066461">
+      <text x="111" y="230">每五轮更新策略</text>
+      <text x="350" y="231">改写提案策略</text>
+      <text x="589" y="231">选择历史基底</text>
+      <text x="828" y="231">汇总全部尝试</text>
+    </g>
+    <g font-size="16.5" fill="#174747">
+      <text x="111" y="256">生成器权重始终冻结</text>
+      <text x="350" y="257">下个窗口开始使用</text>
+      <text x="589" y="257">退化时回退</text>
+      <text x="828" y="257">接受率、增益、无效率</text>
+      <text x="589" y="183" fill="#066461">失败记录也参与下一次改写</text>
+    </g>
+  </g>
+</svg>

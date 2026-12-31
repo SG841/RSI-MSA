@@ -1,0 +1,13 @@
+.venv*/
+.local/
+.cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+data/
+runs/
+analysis/output/
+.env
+*.gguf
+*.safetensors

@@ -1,0 +1,387 @@
+[
+  {
+    "run": "full",
+    "search_seed": 0,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "728efcaf62ba9f626857a234796d69e62ff0b3b5f496504fb7d6f2d374577011",
+    "summary_sha256": "60a0e8394cf4275d5d30cedc2f790d2b39927280e5aa9115a9e91b37812586a8",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "score_only",
+    "search_seed": 0,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "9fcf5a73e65d0b951efe89854535a292811c83b1754d556a84e9f3819aa5d11d",
+    "summary_sha256": "bdcfc6dff8efafd6ca86cfe70e7d098daa445757bd656fff039d78cb7f353918",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "no_meta",
+    "search_seed": 0,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "2c0b60286286738cb2322ac96732cdab805be4b1df725d90820404d26c9a6e98",
+    "summary_sha256": "c796c417267b05ff906e341f95b5c58f2fab9ed26d6aedc472be04784b62e599",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "random",
+    "search_seed": 0,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "9d342c2b5e9354ae3660e469684f4351e1a5bbda1f51c78fae9faae6f7b6c61e",
+    "summary_sha256": "d4f823c26983c7c94a5bcef387208a60bbd8dfe3258651d3c7125b217adb9616",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "guided",
+    "search_seed": 0,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "87501b29271f754cb45d156d747c1fdd3e90df5a4d8178627b728efa60b05004",
+    "summary_sha256": "0237a476d2b5a7250762a8d30465f033de141d90626fe7a4026da9ac87a2259b",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "full_s1",
+    "search_seed": 1,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "eeb8cdebf2d74d2c63dfc1da6ce43e5dbb51191752e893ea5eef5e908048ec54",
+    "summary_sha256": "7e7c2107ddde7a2bdc8dfc305780bba3992fccbc53418aff09e087007c7d777a",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "score_only_s1",
+    "search_seed": 1,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 84.41320592167148,
+    "selection_sha256": "5dd599bab42060c7067043fe9dc8b6bf81ac09e18a77c564de316438f453fb33",
+    "summary_sha256": "269ac5e3b0aa1aa9c046b7dbe8bad522f1a67167879eb314e97bce972fd4a58c",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0,
+      11
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3",
+      "nodes/0011/recipe.py": "e1ba4bb418ba004393f507700477bf3435df58aefafdd1fd4f616f787763ea4a"
+    }
+  },
+  {
+    "run": "no_meta_s1",
+    "search_seed": 1,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 84.56743533585637,
+    "selection_sha256": "5cc586ba62cb76661e7dd7466435f26b6c0bb3d15ff36fe92e6a82373815eecc",
+    "summary_sha256": "951e5896ffbbff8afc46ecf0f789759ce46f941b246e193eec86e674ae575f17",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0,
+      26
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3",
+      "nodes/0026/recipe.py": "545b3679106468904a8434ee42563322ba0d155e29d3a807dec15cd1c60f0741"
+    }
+  },
+  {
+    "run": "random_s1",
+    "search_seed": 1,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 84.7443625072389,
+    "selection_sha256": "f24c7b4f9bd72cf128d13a041ede7cc2e26b2abf7afdb3a61cd4d0675aba5600",
+    "summary_sha256": "615914d966288ec07f83fa082f52f116c23493e2a8908a1f07bc32c4140540ef",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0,
+      23
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3",
+      "nodes/0023/recipe.py": "b03f9d0c63e686d1572027b887b4ff0c98e72826227fb77e5614ac71ec62e910"
+    }
+  },
+  {
+    "run": "guided_s1",
+    "search_seed": 1,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 84.25837862594899,
+    "selection_sha256": "4bb2a340d70d671ceacd61050a5acb02fe03a8590f65a345e2d1c55e20d03311",
+    "summary_sha256": "3c6b1c06d900314c5fe08f51869c03fb5a52d9115c2d09e9af85667c8d0da66e",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0,
+      24
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3",
+      "nodes/0024/recipe.py": "3a2c755542899a636f3a4a171e8ceac4310209283eab1c1b4cac4f53fdb04461"
+    }
+  },
+  {
+    "run": "full_s2",
+    "search_seed": 2,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 84.41077873571031,
+    "selection_sha256": "f74aff9055ffc4f2733fd83893e8679edb9e564ba933f00e6348628562f95d6b",
+    "summary_sha256": "c8059ed56687361dd9967a5cab5119f81dcf9f7837e33c70fdf3d6a2b0086bcf",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0,
+      10
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3",
+      "nodes/0010/recipe.py": "2e8e25fb6a8d3bbc1d7486c25df880b254a2daa6360fa533011c5c45b8bfafc3"
+    }
+  },
+  {
+    "run": "score_only_s2",
+    "search_seed": 2,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "2de131509e178429de3c175fd013a88c7dcf14dd86679e470a3ca18b2a5a5975",
+    "summary_sha256": "442b8a5592939b4da59a41e1b72f3cc06add231655e7ad17515116689ca0faa6",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "no_meta_s2",
+    "search_seed": 2,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "07493d9402ca76b18087907e12efb8471eadbc1edb10ab2088e04f86149dd334",
+    "summary_sha256": "ce59c11144fe6ee85b0dfa3b0169f54053691c3185a7f57fa0ebeb17d478ddd5",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "random_s2",
+    "search_seed": 2,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "0978959052213eb4c196fad584b6c8ea84c89d525f1f9e1e1a71692da4daa64c",
+    "summary_sha256": "c86e897dcc2cbcf4045091723176248388d91d66311d230270bd86d89eebaa3e",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  },
+  {
+    "run": "guided_s2",
+    "search_seed": 2,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_score": 83.80083597008243,
+    "selection_sha256": "d529aaa9753cd7d125d693bbd8cdc3786404795881596e1c93ece697f7c36ee4",
+    "summary_sha256": "b93c6143ad746d35a6861fd701bed56d82c38a1b68290530c5d708a0e600a858",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "nodes": [
+      0
+    ],
+    "recipes": {
+      "nodes/0000/recipe.py": "a3093032a1d99e3cc14d652caff0fc65c1586a0076521ec52d89b14a21434bd3"
+    }
+  }
+]

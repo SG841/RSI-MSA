@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="262" viewBox="0 0 940 262">
+<title>各组搜索验证、新种子验证及独立测试相对根节点的分差</title>
+<g font-family="Liberation Serif, LocalCJK, Noto Serif CJK SC, serif" font-size="17">
+<text x="222" y="20" text-anchor="middle" fill="#23446c" font-weight="700">（a）验证分差</text>
+<text x="651" y="20" text-anchor="middle" fill="#23446c" font-weight="700">（b）测试分差与视频配对区间</text>
+<circle cx="104.00" cy="46" r="6.4" fill="#23446c"/>
+<text x="119" y="52" text-anchor="start" fill="#142639" font-weight="400">原训练种子</text>
+<path d="M245.00 38l8 8-8 8-8-8z" fill="#04746e"/>
+<text x="261" y="52" text-anchor="start" fill="#142639" font-weight="400">新训练种子</text>
+<text x="554" y="52" text-anchor="middle" fill="#142639" font-weight="400">相对根节点的分差（分）</text>
+<text x="823" y="52" text-anchor="middle" fill="#142639" font-weight="400">均值及 95% 区间</text>
+<path d="M383.00 3.00L383.00 256.00" stroke="#bbc6ce" stroke-width="1"/>
+<path d="M95.00 66.00L95.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="95" y="250" text-anchor="middle" fill="#142639" font-weight="400">0.0</text>
+<path d="M170.00 66.00L170.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="170" y="250" text-anchor="middle" fill="#142639" font-weight="400">0.1</text>
+<path d="M245.00 66.00L245.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="245" y="250" text-anchor="middle" fill="#142639" font-weight="400">0.2</text>
+<path d="M320.00 66.00L320.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="320" y="250" text-anchor="middle" fill="#142639" font-weight="400">0.3</text>
+<path d="M408.00 66.00L408.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="408" y="250" text-anchor="middle" fill="#142639" font-weight="400">−0.8</text>
+<path d="M481.00 66.00L481.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="481" y="250" text-anchor="middle" fill="#142639" font-weight="400">−0.4</text>
+<path d="M554.00 66.00L554.00 228.00" stroke="#778694" stroke-width="2"/>
+<text x="554" y="250" text-anchor="middle" fill="#142639" font-weight="400">0</text>
+<path d="M627.00 66.00L627.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="627" y="250" text-anchor="middle" fill="#142639" font-weight="400">0.4</text>
+<path d="M700.00 66.00L700.00 228.00" stroke="#ccd3db" stroke-width="1"/>
+<text x="700" y="250" text-anchor="middle" fill="#142639" font-weight="400">0.8</text>
+<path d="M95.00 228.00L360.00 228.00" stroke="#142639" stroke-width="1.5"/>
+<path d="M408.00 228.00L700.00 228.00" stroke="#142639" stroke-width="1.5"/>
+<text x="77" y="91" text-anchor="end" fill="#142639" font-weight="400">完整反馈</text>
+<path d="M247.49 85.00L140.74 85.00" stroke="#8496a9" stroke-width="3"/>
+<circle cx="247.49" cy="85" r="6.4" fill="#23446c"/>
+<path d="M140.74 77l8 8-8 8-8-8z" fill="#04746e"/>
+<path d="M468.28 85.00L588.75 85.00" stroke="#23446c" stroke-width="3.5"/>
+<path d="M468.28 78.00L468.28 92.00" stroke="#23446c" stroke-width="2.3"/>
+<path d="M588.75 78.00L588.75 92.00" stroke="#23446c" stroke-width="2.3"/>
+<circle cx="529.19" cy="85" r="6.4" fill="#23446c"/>
+<text x="786" y="91" text-anchor="end" fill="#23446c" font-weight="700">−0.136</text>
+<text x="933" y="91" text-anchor="end" fill="#142639" font-weight="400">[−0.470, +0.190]</text>
+<text x="77" y="132" text-anchor="end" fill="#142639" font-weight="400">仅分数</text>
+<path d="M248.09 126.00L325.04 126.00" stroke="#8496a9" stroke-width="3"/>
+<circle cx="248.09" cy="126" r="6.4" fill="#23446c"/>
+<path d="M325.04 118l8 8-8 8-8-8z" fill="#04746e"/>
+<path d="M498.89 126.00L613.93 126.00" stroke="#23446c" stroke-width="3.5"/>
+<path d="M498.89 119.00L498.89 133.00" stroke="#23446c" stroke-width="2.3"/>
+<path d="M613.93 119.00L613.93 133.00" stroke="#23446c" stroke-width="2.3"/>
+<circle cx="557.79" cy="126" r="6.4" fill="#23446c"/>
+<text x="786" y="132" text-anchor="end" fill="#23446c" font-weight="700">+0.021</text>
+<text x="933" y="132" text-anchor="end" fill="#142639" font-weight="400">[−0.302, +0.328]</text>
+<text x="77" y="173" text-anchor="end" fill="#142639" font-weight="400">固定策略</text>
+<path d="M286.65 167.00L167.96 167.00" stroke="#8496a9" stroke-width="3"/>
+<circle cx="286.65" cy="167" r="6.4" fill="#23446c"/>
+<path d="M167.96 159l8 8-8 8-8-8z" fill="#04746e"/>
+<path d="M509.59 167.00L663.41 167.00" stroke="#23446c" stroke-width="3.5"/>
+<path d="M509.59 160.00L509.59 174.00" stroke="#23446c" stroke-width="2.3"/>
+<path d="M663.41 160.00L663.41 174.00" stroke="#23446c" stroke-width="2.3"/>
+<circle cx="585.63" cy="167" r="6.4" fill="#23446c"/>
+<text x="786" y="173" text-anchor="end" fill="#23446c" font-weight="700">+0.173</text>
+<text x="933" y="173" text-anchor="end" fill="#142639" font-weight="400">[−0.243, +0.600]</text>
+<text x="77" y="214" text-anchor="end" fill="#142639" font-weight="400">随机抽参</text>
+<path d="M330.88 208.00L302.96 208.00" stroke="#8496a9" stroke-width="3"/>
+<circle cx="330.88" cy="208" r="6.4" fill="#23446c"/>
+<path d="M302.96 200l8 8-8 8-8-8z" fill="#04746e"/>
+<path d="M429.50 208.00L573.96 208.00" stroke="#23446c" stroke-width="3.5"/>
+<path d="M429.50 201.00L429.50 215.00" stroke="#23446c" stroke-width="2.3"/>
+<path d="M573.96 201.00L573.96 215.00" stroke="#23446c" stroke-width="2.3"/>
+<circle cx="501.77" cy="208" r="6.4" fill="#23446c"/>
+<text x="786" y="214" text-anchor="end" fill="#23446c" font-weight="700">−0.286</text>
+<text x="933" y="214" text-anchor="end" fill="#142639" font-weight="400">[−0.682, +0.109]</text>
+</g></svg>

@@ -1,0 +1,48 @@
+{
+  "demo_guided": {
+    "successful_repairs": [
+      7
+    ],
+    "same_predictions_as_parent": [],
+    "same_predictions_as_earlier": [
+      4,
+      11,
+      12
+    ],
+    "large_mae": [],
+    "same_as_earlier_ast": [
+      11,
+      12
+    ],
+    "final_errors": {
+      "NameError": 1
+    }
+  },
+  "demo": {
+    "successful_repairs": [
+      4,
+      7
+    ],
+    "same_predictions_as_parent": [
+      4,
+      5,
+      7,
+      9,
+      10,
+      11
+    ],
+    "same_predictions_as_earlier": [
+      4,
+      5,
+      7,
+      9,
+      10,
+      11
+    ],
+    "large_mae": [],
+    "same_as_earlier_ast": [],
+    "final_errors": {
+      "RuntimeError": 4
+    }
+  }
+}
